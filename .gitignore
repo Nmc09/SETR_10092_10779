@@ -399,3 +399,16 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+.pio/
+.vscode/
+build/
+
+**/.pio/
+**/.vscode/
+**/build/
+
+**/.ninja*
+**/*.bin
+**/*.elf
+**/*.map
+**/*.o
